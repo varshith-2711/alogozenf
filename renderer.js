@@ -113,7 +113,7 @@ async function analyzeCodeWithGemini(fileContent, userDescription) {
 }
 
 async function callGeminiAPI(payload) {
-    const apiKey = "";
+    const apiKey = "AIzaSyAw24srbz2XP0D5NdcwwslC0L6enqG7m_I";
     if (!apiKey) throw new Error("API key is not set. Please add it to renderer.js.");
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`;
     const response = await fetch(apiUrl, {

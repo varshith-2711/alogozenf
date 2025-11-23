@@ -58,6 +58,6 @@ npm run build
 The completed installer will be available in the dist folder.
 
 ©️ License & Copyright
-Made by Thrinath © 2025. All rights reserved.
+Made by Varshith © 2025. All rights reserved.
 
 This project is for personal and educational use. Please do not distribute without permission.
